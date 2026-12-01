@@ -1,0 +1,17 @@
+{
+  "name": "zip-to-mrpack",
+  "version": "1.0.0",
+  "description": "Convert a CurseForge modpack ZIP into a Modrinth .mrpack. Mods on Modrinth are linked by hash, the rest are bundled.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "zip-to-mrpack": "bin/cli.js" },
+  "files": ["src", "bin"],
+  "scripts": {
+    "test": "node --test test/convert.test.js"
+  },
+  "keywords": ["minecraft", "curseforge", "modrinth", "mrpack", "modpack", "prism-launcher", "converter"],
+  "homepage": "https://mctoolbox.net/zip-to-mrpack",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": { "jszip": "^3.10.1" }
+}
